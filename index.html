@@ -6,11 +6,23 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aashay Motiwala</title>
+  <meta name="description" content="Aashay Motiwala's portfolio: software, cloud, machine learning, and things built along the way.">
+  <meta name="theme-color" content="#111a1a">
+  <script>
+    try {
+      if (localStorage.getItem("portfolio-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch (error) {
+      console.warn("Could not read the saved theme preference.", error);
+    }
+  </script>
   <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700,200" rel="stylesheet">
   <link href="https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css" rel="stylesheet">
   <link href="css/aos.css?ver=1.1.0" rel="stylesheet">
   <link href="css/bootstrap.min.css?ver=1.1.0" rel="stylesheet">
   <link href="css/main.css?ver=1.1.0" rel="stylesheet">
+  <link href="css/portfolio.css" rel="stylesheet">
   <noscript>
     <style type="text/css">
       [data-aos] {
@@ -22,11 +34,17 @@
 </head>
 
 <body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header>
     <div class="profile-page sidebar-collapse">
       <nav class="navbar navbar-expand-lg fixed-top navbar-transparent bg-primary" color-on-scroll="400">
         <div class="container">
-          <div class="navbar-translate"><a class="navbar-brand" href="#" rel="tooltip"></a>
+          <div class="navbar-translate"><a class="navbar-brand" href="#top" aria-label="Aashay Motiwala, back to top">AM<span>.</span></a>
+            <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode" hidden>
+              <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+              <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+              <span>Theme</span>
+            </button>
             <button class="navbar-toggler navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation"
               aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><span
                 class="navbar-toggler-bar bar1"></span><span class="navbar-toggler-bar bar2"></span><span
@@ -36,8 +54,10 @@
             <ul class="navbar-nav">
               <li class="nav-item"><a class="nav-link smooth-scroll" href="#about">About</a></li>
               <li class="nav-item"><a class="nav-link smooth-scroll" href="#skill">Skills</a></li>
-              <li class="nav-item"><a class="nav-link smooth-scroll" href="#portfolio">Portfolio</a></li>
+              <li class="nav-item"><a class="nav-link smooth-scroll" href="#hobbies">Beyond</a></li>
               <li class="nav-item"><a class="nav-link smooth-scroll" href="#experience">Experience</a></li>
+              <li class="nav-item"><a class="nav-link smooth-scroll" href="#portfolio">Portfolio</a></li>
+              <li class="nav-item"><a class="nav-link smooth-scroll" href="#writing">Writing</a></li>
               <li class="nav-item"><a class="nav-link smooth-scroll" href="#contact">Contact</a></li>
             </ul>
           </div>
@@ -45,36 +65,22 @@
       </nav>
     </div>
   </header>
-  <div class="page-content">
+  <main class="page-content" id="main-content">
     <div>
       <div class="profile-page">
         <div class="wrapper">
-          <div class="page-header page-header-small" filter-color="green">
-            <div class="page-header-image" data-parallax="true" style="background-image: url('images/cc-bg-1.jpg')">
+          <section class="cinematic-hero" aria-labelledby="hero-title">
+            <div class="hero-portrait" role="img" aria-label="Portrait of Aashay Motiwala"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+              <p class="hero-kicker"><span></span> AASHAY MOTIWALA <b>/</b> SOFTWARE DEVELOPER</p>
+              <h1 id="hero-title">Curious mind.<br><em>Built to create.</em></h1>
+              <p class="hero-description">Making complex things a little more useful, one good question at a time.</p>
+              <a class="hero-link smooth-scroll" href="#portfolio"><span aria-hidden="true">↗</span> Explore my work</a>
+              <a class="resume-link" href="./AashayMotiwalaResume.pdf" target="_blank" rel="noopener noreferrer">View résumé ↗</a>
             </div>
-            <div class="container">
-              <div class="content-center">
-                <div class="cc-profile-image"><a href="#"><img src="images/Aashay.jpg" alt="Image" /></a></div>
-                <div class="h2 title">Aashay Motiwala</div>
-                <p class="category text-white">Software Developer, Data Science Enthusiast</p><a
-                  class="btn btn-primary smooth-scroll mr-2" href="#contact" data-aos="zoom-in"
-                  data-aos-anchor="data-aos-anchor">Contact Me</a><a class="btn btn-primary"
-                  href="./AashayMotiwalaResume.pdf" data-aos="zoom-in" data-aos-anchor="data-aos-anchor"
-                  target="blank">Download CV</a>
-              </div>
-            </div>
-            <div class="section">
-              <div class="container">
-                <div class="button-container"><a class="btn btn-default btn-round btn-lg btn-icon"
-                    href="https://www.linkedin.com/in/aashay-motiwala-1b9123173/" rel="tooltip" title="LinkedIn Me!!"><i
-                      class="fa fa-linkedin"></i></a><a class="btn btn-default btn-round btn-lg btn-icon"
-                    href="https://www.instagram.com/aashay_motiwala/" rel="tooltip" title="Follow me on Instagram"><i
-                      class="fa fa-instagram"></i></a>
-                  <a class="btn btn-default btn-round btn-lg btn-icon" href="https://github.com/Aashay12/" rel="tooltip"
-                    title="Stalk my Github :)"><i class="fa fa-github"></i></a></div>
-              </div>
-            </div>
-          </div>
+            <div class="hero-bottom"><span>BASED IN SEATTLE, WA</span><a class="smooth-scroll" href="#about">SCROLL TO EXPLORE ↓</a><span>01 / 07</span></div>
+          </section>
         </div>
       </div>
       <div class="section" id="about">
@@ -83,37 +89,18 @@
             <div class="row">
               <div class="col-lg-6 col-md-12">
                 <div class="card-body">
-                  <div class="h4 mt-0 title">Who am I?</div>
-                  <p>Diligent backend & web development enthusiast with demonstrated history of working with Cloud
-                    Solutions, APIs and web frameworks. Firm believer in productive brainstorming to convert general
-                    problems into algorithmic solutions through innovative approaches.</p>
-                  <p>I am an avid learner and usually updated with the latest technologies, frameworks and programming
-                    practices. Also, a team player, sports enthusiast and a good listener. <a
-                      href="https://github.com/Aashay12" target="_blank">My Git-hub</a></p>
+                  <div class="h4 mt-0 title">Hi, I'm Aashay.</div>
+                  <p>I like big questions, good teammates, and making complicated things feel a little simpler.</p>
+                  <p>I'm a software engineer in Seattle, curious about AI, cloud systems, and the ideas that make everyday life work better.</p>
+                  <p>Away from the screen, I'm into all kinds of racket sports, volleyball, guitar, piano, and reading about stars and astrophysics. Lately I've been getting to know the gym, too: leg day and I are still negotiating.</p>
                 </div>
               </div>
               <div class="col-lg-6 col-md-12">
                 <div class="card-body">
-                  <div class="h4 mt-0 title">Basic Information</div>
-                  <div class="row">
-                    <div class="col-sm-4"><strong class="text-uppercase">Age:</strong></div>
-                    <div class="col-sm-8">24</div>
-                  </div>
-                  <div class="row mt-3">
-                    <div class="col-sm-4"><strong class="text-uppercase">Email:</strong></div>
-                    <div class="col-sm-8">ashaymotiwala@gmail.com</div>
-                  </div>
-                  <div class="row mt-3">
-                    <div class="col-sm-4"><strong class="text-uppercase">Phone:</strong></div>
-                    <div class="col-sm-8">(+1) 669-204-8995</div>
-                  </div>
-                  <div class="row mt-3">
-                    <div class="col-sm-4"><strong class="text-uppercase">Address:</strong></div>
-                    <div class="col-sm-8">Santa Clara, California, U.S.A</div>
-                  </div>
-                  <div class="row mt-3">
-                    <div class="col-sm-4"><strong class="text-uppercase">Languages:</strong></div>
-                    <div class="col-sm-8">English, Hindi</div>
+                  <div class="about-note">
+                    <span>THE SHORT VERSION</span>
+                    <p>Curious by default.<br>Collaborative by choice.</p>
+                    <a href="mailto:aashaymotiwala29@gmail.com">Say hello ↗</a>
                   </div>
                 </div>
               </div>
@@ -123,38 +110,34 @@
       </div>
       <div class="section" id="skill">
         <div class="container">
-          <div class="h4 text-center mb-4 title">Technical Skills</div>
+          <div class="h4 text-center mb-4 title">What makes me curious.</div>
           <div class="card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
             <div class="card-body">
               <div class="row">
                 <div class="col-md-6">
-                  <div class="progress-container progress-primary"><strong class="text-uppercase"><span
-                        class="progress-badge">Frameworks & Web Technologies</span></strong>
-                    <div class="progress-container progress-primary"><span class="progress-badge">Dropwizard, Spring,
-                        Kafka, ReactJS, NodeJS, Vue, Flask, REST, HTML</span></div>
+                  <div class="progress-container progress-primary"><strong><span
+                        class="progress-badge">Software that helps</span></strong>
+                    <div class="progress-container progress-primary"><span class="progress-badge">Useful products, thoughtful systems, and fewer things that make you say “why doesn't this work?”</span></div>
                   </div>
                 </div>
                 <div class="col-md-6">
-                  <div class="progress-container progress-primary"><strong class="text-uppercase"><span
-                        class="progress-badge">Cloud Technologies</span></strong>
-                    <div class="progress-container progress-primary"><span class="progress-badge">AWS Elastic Cache, AWS
-                        ECS - ECR, Kubernetes, AWS Lambda, EC2, Google Cloud, Git Action</span></div>
+                  <div class="progress-container progress-primary"><strong><span
+                        class="progress-badge">AI &amp; discovery</span></strong>
+                    <div class="progress-container progress-primary"><span class="progress-badge">Exploring how intelligent tools can help people solve real problems.</span></div>
                   </div>
                 </div>
               </div>
               <div class="row">
                 <div class="col-md-6">
-                  <div class="progress-container progress-primary"><strong class="text-uppercase"><span
-                        class="progress-badge">Languages</span></strong>
-                    <div class="progress-container progress-primary"><span class="progress-badge">Python, Java,
-                        JavaScript, Typescript, SQL, HTML , Ruby on Rails, Bash, C</span></div>
+                  <div class="progress-container progress-primary"><strong><span
+                        class="progress-badge">Big-picture thinking</span></strong>
+                    <div class="progress-container progress-primary"><span class="progress-badge">Turning messy information into insights people can actually use.</span></div>
                   </div>
                 </div>
                 <div class="col-md-6">
-                  <div class="progress-container progress-primary"><strong class="text-uppercase"><span
-                        class="progress-badge">Databases</span></strong>
-                    <div class="progress-container progress-primary"><span class="progress-badge">AWS S3, Redis, MySQL,
-                        MongoDB, Oracle, Hive</span></div>
+                  <div class="progress-container progress-primary"><strong><span
+                        class="progress-badge">Better together</span></strong>
+                    <div class="progress-container progress-primary"><span class="progress-badge">Listening, sharing ideas, and building with people who see things differently.</span></div>
                   </div>
                 </div>
               </div>
@@ -162,11 +145,155 @@
           </div>
         </div>
       </div>
+            <div class="section" id="hobbies">
+              <div class="container">
+                <div class="h4 text-center mb-4 title">Curious about IoT and hardware.</div>
+                <div class="card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+                  <div class="card-body">
+                    <div class="row">
+                      <div class="col-md-9">
+                        <div class="progress-container progress-primary">
+                          <p>I enjoy exploring how hardware and software come together. This 3D-printed project was a chance to learn through tinkering with moving parts, motors, and embedded systems.</p>
+                        </div>
+                      </div>
+                      <div class="col-md-3">
+                        <div class="hobbies-video">
+                          <video width="250" controls autoplay muted loop playsinline preload="metadata">
+                            <source src="./IronMan.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                          </video>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section" id="experience">
+              <div class="container cc-experience">
+                <div class="h4 text-center mb-4 title">A few chapters so far.</div>
+                <div class="card">
+                  <div class="row">
+                    <div class="col-md-3 bg-primary"><div class="card-body cc-experience-header">
+                      <p>July 2023 - Present</p><div class="h5"><b>Arity / INRIX (Allstate)</b></div>
+                    </div></div>
+                    <div class="col-md-9"><div class="card-body">
+                      <div class="h5">Software Engineer II</div>
+                      <p>I work with a great team to turn traffic data into insights that help people understand the roads.</p>
+                    </div></div>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="row">
+                    <div class="col-md-3 bg-primary"><div class="card-body cc-experience-header">
+                      <p>January 2023 - July 2023</p><div class="h5"><b>Frugal Innovation Hub</b></div>
+                    </div></div>
+                    <div class="col-md-9"><div class="card-body">
+                      <div class="h5">React Developer</div>
+                      <p>Helped build an app for more sustainable scenic trips. A better route can be a better story, too.</p>
+                    </div></div>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="row">
+                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body cc-experience-header">
+                        <br><br>
+                        <p>June 2022 - September 2022</p>
+                        <div class="h5"><b>INRIX</b></div>
+                      </div>
+                    </div>
+                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body">
+                        <div class="h5">Software Engineer Intern</div>
+                        <p>Built tools to make traffic and road hazards easier to see. Turns out a bird's-eye view can be pretty useful.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="row">
+                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body cc-experience-header">
+                        <br><br>
+                        <p>2020 - 2021</p>
+                        <div class="h5"><b>Capgemini</b></div>
+                      </div>
+                    </div>
+                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body">
+                        <div class="h5">Software Developer Intern</div>
+                        <p>Explored how machine learning could help spot patterns in images and transactions.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="row">
+                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body cc-experience-header">
+                        <br>
+                        <br>
+                        <p>2019 - 2020</p>
+                        <div class="h5"><b>TryCatch Group</b></div>
+                      </div>
+                    </div>
+                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body">
+                        <div class="h5">ML Intern</div>
+                        <p>Learned by building, sharing ideas, and asking data questions about everything from conversations to cricket.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="experience-more">Want the full story? <a href="./AashayMotiwalaResume.pdf" target="_blank" rel="noopener noreferrer">Explore my résumé ↗</a></p>
+              </div>
+            </div>
+            <div class="section">
+              <div class="container cc-education">
+                <div class="h4 text-center mb-4 title">Education</div>
+                <div class="card">
+                  <div class="row">
+                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body cc-education-header">
+                        <p>2021 - March 2023</p>
+                        <div class="h5"><b>Master's Degree</b></div>
+                      </div>
+                    </div>
+                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body">
+                        <div class="h5">Master of Science in Computer Science and Engineering</div>
+                        <p class="category">Santa Clara University</p>
+                        <p>GPA: 3.9 / 4.0</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="row">
+                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body cc-education-header">
+                        <p>2016 - 2020</p>
+                        <div class="h5"><b>Bachelor's Degree</b></div>
+                      </div>
+                    </div>
+                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
+                      <div class="card-body">
+                        <div class="h5">Bachelor of Engineering - Information Technology</div>
+                        <p class="category">Mumbai University, India</p>
+                        <p>GPA: 3.56 / 4.0</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
       <div class="section" id="portfolio">
         <div class="container">
           <div class="row">
             <div class="col-md-6 ml-auto mr-auto">
-              <div class="h4 text-center mb-4 title">Portfolio</div>
+              <div class="h4 text-center mb-4 title">Things I've helped bring to life.</div>
               <div class="nav-align-center">
               </div>
             </div>
@@ -177,64 +304,70 @@
                 <div class="row">
                   <div class="col-md-6">
                     <div class="cc-porfolio-image img-raised" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-                      <a href="https://github.com/Aashay12/Instagram_" target="blank">
-                        <figure class="cc-effect"><img src="images/Mern.jpg" alt="Image" />
+                      <a href="https://inrix.com/scorecard/" target="_blank" rel="noopener noreferrer">
+                        <figure class="cc-effect"><img src="images/art-traffic.svg" alt="" />
                           <figcaption>
-                            <div class="h4">Instagram Clone (MERN Stack Project with Redux)</div>
-                            <p>Social Media application.</p>
+                            <div class="h4">Global Traffic Scorecard</div>
+                            <p>Helping cities understand congestion and travel patterns</p>
                           </figcaption>
                         </figure>
                       </a></div>
                     <div class="cc-porfolio-image img-raised" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-                      <a href="https://github.com/Aashay12/E-voting-System-Using-Block-Chain" target="blank">
-                        <figure class="cc-effect"><img src="images/project-1.jpg" alt="Image" width="600" />
+                      <a href="https://github.com/Aashay12/Instagram_" target="_blank" rel="noopener noreferrer">
+                        <figure class="cc-effect"><img src="images/art-social.svg" alt="" />
+                          <figcaption>
+                            <div class="h4">A little social experiment</div>
+                            <p>An Instagram-inspired app</p>
+                          </figcaption>
+                        </figure>
+                      </a></div>
+                    <div class="cc-porfolio-image img-raised" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+                      <a href="https://github.com/Aashay12/E-voting-System-Using-Block-Chain" target="_blank" rel="noopener noreferrer">
+                        <figure class="cc-effect"><img src="images/art-vote.svg" alt="" />
                           <figcaption>
                             <div class="h4">E-Voting System</div>
-                            <p>Using Block-Chain</p>
+                            <p>Exploring a different way to vote</p>
                           </figcaption>
                         </figure>
                       </a></div>
                     <div class="cc-porfolio-image img-raised" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
                       <a href="https://github.com/Aashay12/Medical-Image-Classification-Using-GCP-Auto-ML"
-                        target="blank">
-                        <figure class="cc-effect"><img src="images/project-3.jpg" alt="Image" width="600"
-                            height="334" />
+                        target="_blank" rel="noopener noreferrer">
+                        <figure class="cc-effect"><img src="images/art-medical.svg" alt="" />
                           <figcaption>
                             <div class="h4">Medical Image Classification</div>
-                            <p>Using GCP and Auto-ML</p>
+                            <p>Exploring how AI can learn from images</p>
                           </figcaption>
                         </figure>
                       </a></div>
                   </div>
                   <div class="col-md-6">
                     <div class="cc-porfolio-image img-raised" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-                      <a href="https://github.com/Aashay12/Dungeon_COEN_359" target="blank">
-                        <figure class="cc-effect"><img src="images/project-2.jpg" alt="Image" width="600"
-                            height="300" />
+                      <a href="https://github.com/Aashay12/Dungeon_COEN_359" target="_blank" rel="noopener noreferrer">
+                        <figure class="cc-effect"><img src="images/art-pattern.svg" alt="" />
                           <figcaption>
                             <div class="h4">Design Pattern Project</div>
-                            <p>Academic project related to Builder Pattern in Java </p>
+                            <p>Building blocks for better software</p>
                           </figcaption>
                         </figure>
                       </a></div>
 
                     <div class="cc-porfolio-image img-raised" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-                      <a href="https://github.com/Aashay12/Fraud-Detection-using-GCP-Tensorflow" target="blank">
-                        <figure class="cc-effect"><img src="images/project-4.jpg" alt="Image" width="600"
-                            height="340" />
+                      <a href="https://github.com/Aashay12/Fraud-Detection-using-GCP-Tensorflow" target="_blank" rel="noopener noreferrer">
+                        <figure class="cc-effect"><img src="images/art-fraud.svg" alt="" />
                           <figcaption>
                             <div class="h4">Fraud Detection Model</div>
-                            <p>Using GCP - Tensorflow</p>
+                            <p>Finding the unusual in the everyday</p>
                           </figcaption>
                         </figure>
                       </a></div>
 
                     <div class="cc-porfolio-image img-raised" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-                      <a href="https://github.com/Aashay12?tab=repositories" target="blank">
-                        <figure class="cc-effect"><img src="images/Git.jpg" alt="Image" height="340" />
+                      <a href="https://github.com/Aashay12?tab=repositories" target="_blank" rel="noopener noreferrer">
+                        <figure class="cc-effect"><img src="images/art-pattern.svg" alt="" />
                           <figcaption>
                             <div class="h4">Other Projects</div>
-                            <p>Git-hub</p>
+                            <p>There's more on GitHub</p>
                           </figcaption>
                         </figure>
                       </a></div>
@@ -322,284 +455,56 @@
     </div>
   </div>
 </div> -->
-            <div class="section" id="experience">
-              <div class="container cc-experience">
-                <div class="h4 text-center mb-4 title">Work Experience</div>
-                <div class="card">
-                  <div class="row">
-                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body cc-experience-header">
-                        <br><br>
-                        <p>June 2022 - September 2022</p>
-                        <div class="h5"><b>INRIX</b></div>
-                      </div>
-                    </div>
-                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body">
-                        <div class="h5">Java Software Developer Intern</div>
-                        <p align="justify">▪ Developed “Drone-View”, a real-time traffic/vehicle tracing tool based on
-                          DropWizard, to reduce the
-                          number of back-of-queue incidents, lowering client's infrastructure costs by roughly 21%.<br>
-                          ▪ Leveraged Kafka and AWS Elastic Cache to stream and effectively store 10 Million datapoints
-                          and achieve fast read/write speeds for displaying 500k data points per minute on the map. Used
-                          AWS S3 which allowed the user to go back in time and replay the traffic flow at the time of
-                          incident. For CI/CD, deployed the
-                          application using AWS Kubernetes, ECS, ECR, and Git Actions.<br>
-                          ▪ Created Road Water Safety Alert Service that displayed risky road conditions on maps using
-                          Kafka Queue,
-                          AWS cloud services and Restful APIs.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="card">
-                  <div class="row">
-                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body cc-experience-header">
-                        <br><br>
-                        <p>August 2020 - February 2021</p>
-                        <div class="h5"><b>Capgemini</b></div>
-                      </div>
-                    </div>
-                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body">
-                        <div class="h5">Software Developer Intern</div>
-                        <p align="justify">▪ Worked on ‘Running visual quality inspection at the edge with Google Cloud’
-                          using Google Cloud Platform’s
-                          AutoML and BigQuery to identify defects on metal plates by identifying cracks, weak bonds from
-                          the image
-                          datasets containing sample images. <br>
-                          ▪ Created a pneumonia detection model which provided precision and recall rate of 96.66%. Was
-                          achieved
-                          by using AutoML Vision and Gradient boosted model using 5190 Chest X-Ray images.<br>
-                          ▪ Developed model for Fraud detection in transactions and streamlined the data using GCP’s
-                          Dataflow and
-                          AI platform which eventually stored the predicted information on cloud storage using Big
-                          Query.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="card">
-                  <div class="row">
-                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body cc-experience-header">
-                        <br>
-                        <br>
-                        <p>August 2019 - February 2020</p>
-                        <div class="h5"><b>TryCatch Group</b></div>
-                      </div>
-                    </div>
-                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body">
-                        <div class="h5">ML Intern</div>
-                        <p align="justify">▪ To analyze polarity and subjectivity score behind every tweet, generated
-                          sentimental analysis on ‘Elections in India’ using Tweepy API. Used Text blob and Vader
-                          libraries.<br>
-                          ▪ Developed Gender recognition using Support Vector machine. Lead the project to educate this
-                          and other similar projects to the students that were enrolled at Try catch.<br>
-                          ▪ Designed an ML based ‘Indian Premier League 2008-2018’ model that analyzed key success
-                          factors for top cricket
-                          teams in the IPL. The match’s data set contains 18 variables and 600+ observations with the
-                          delivery’s data set
-                          containing 21 variables and 160,000+ observations.<p>
-
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="card">
-                  <div class="row">
-                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body cc-experience-header">
-                        <br>
-                        <p>June 2018 - August 2018</p>
-                        <div class="h5"><b>TechCryptors</b></div>
-                      </div>
-                    </div>
-                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body">
-                        <div class="h5">Embedded Systems & Software Developer Intern</div>
-                        <p align="justify">▪ Built IoT systems like ‘Obstacle Avoiding Robot’ and ‘Fire Management
-                          System’ using Arduino which communicated to the server using Thing speak for analyzing the
-                          data on the go.<br>
-                          ▪ Volunteered various workshops organized at different colleges including IIT Bombay. Taught
-                          students about IOT,
-                          Embedded Systems, Robotics and Game Development as an assistant in teaching. <br>
-                          ▪ Organized workshops on Game development (Unity), IOT, Robotics etc.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="section">
-              <div class="container cc-education">
-                <div class="h4 text-center mb-4 title">Education</div>
-                <div class="card">
-                  <div class="row">
-                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body cc-education-header">
-                        <p>2021 - Present</p>
-                        <div class="h5"><b>Master's Degree</b></div>
-                      </div>
-                    </div>
-                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body">
-                        <div class="h5">Master of Science in Computer Science</div>
-                        <p class="category">Santa Clara University</p>
-                        <p>Candidate for Master's in Computer Science with overall GPA of 3.96/4.00<br>
-                          <i> Courses Taken:</i><br>
-                          Design and Analysis of Algorithms,
-                          Computer Architecture,
-                          Computer Networks,
-                          Distributed Systems,
-                          Machine Learning,
-                          Advanced Database Systems,
-                          Advanced Operating Systems <br>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="card">
-                  <div class="row">
-                    <div class="col-md-3 bg-primary" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body cc-education-header">
-                        <p>2016 - 2020</p>
-                        <div class="h5"><b>Bachelor's Degree</b></div>
-                      </div>
-                    </div>
-                    <div class="col-md-9" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                      <div class="card-body">
-                        <div class="h5">Bachelor of Engineering - Information Technology</div>
-                        <p class="category">Mumbai University, India</p>
-                        Candidate for Bachelor of Engineering in Information Technology with overall GPA of 3.56/4.00
-                        <p><i> Courses Taken:</i><br>
-                          Artificial Intelligence, Data Structure, Operating Systems, Advanced Data Structure and
-                          Analysis of
-                          Algorithm, Software Engineering, Wireless Computer Networks and Internet Of Things.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="section" id="skill">
-              <div class="container">
-                <div class="h4 text-center mb-4 title">My love for IOT/Embedded</div>
-                <div class="card" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-                  <div class="card-body">
-                    <div class="row">
-                      <div class="col-md-9">
-                        <div class="progress-container progress-primary"><strong class="text-uppercase"><span
-                              class="progress-badge" style="font-size: large;">What I do in my free
-                              time!</span></strong>
-                          <p style="font-size: medium;">I recently completed a 3D printing hobby project during my free
-                            time, where I was able to combine my interest in embedded systems and 3D printing. It
-                            took me around three weeks to finish, and while it required a lot of hard work, I'm happy
-                            with the end result. The build featured 48 moving parts and utilized 10 servo motors to
-                            create a realistic look and feel.</p>
-                          <p style="font-size: medium;">
-                            This project was quite challenging, as it required me to carefully design each part and
-                            ensure
-                            that they all fit together seamlessly. It was a great opportunity for me to hone my skills
-                            in
-                            both 3D printing and embedded systems, and I'm proud of what I was able to accomplish.</p>
-                          Items Used
-                          <ul>
-                            <li>
-                              Materials used - eSun+ PLA
-                            </li>
-                            <li>Arduino Nano (Every or not)</li>
-                            <li>PCA9685</li>
-                            <li>3x4 Right Angle Male Header
-                            </li>
-                            <li>Wing Servo (corona ds-239mg)
-                            </li>
-                            <li>sg90 Servo
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                      <div class="col-md-3">
-                        <video style="margin-right: 60px;" width="250" height="auto" controls>
-                          <source src="./IronMan.MOV" type="video/mp4">
-                          Your browser does not support the video tag.
-                        </video>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
-          <br><br>
+        </div>
+      </div>
+          <section class="section writing" id="writing">
+            <div class="container">
+              <h2 class="h4 text-center mb-4 title">From my blog.</h2>
+              <p class="writing-intro">A few things I've learned along the way, written down for the next curious person.</p>
+              <div class="writing-grid">
+                <a class="writing-card" href="https://medium.com/@ashaymotiwala/tackling-the-bounded-buffer-problem-aka-producer-consumer-problem-using-semaphores-42b4b22f2448" target="_blank" rel="noopener noreferrer">
+                  <span>01 / MAKING SENSE OF CONCURRENCY</span>
+                  <h3>When everything wants a turn.</h3>
+                  <p>A friendlier look at the producer-consumer problem.</p>
+                  <strong>Read on Medium ↗</strong>
+                </a>
+                <a class="writing-card" href="https://medium.com/@ashaymotiwala/higher-order-functions-components-in-react-js-a93dce5f30cb" target="_blank" rel="noopener noreferrer">
+                  <span>02 / THINKING IN COMPONENTS</span>
+                  <h3>Small pieces, bigger ideas.</h3>
+                  <p>A guide to higher-order functions and components in React.</p>
+                  <strong>Read on Medium ↗</strong>
+                </a>
+                <a class="writing-card" href="https://medium.com/@ashaymotiwala/dockerize-your-react-native-application-the-right-way-541e049c59cf" target="_blank" rel="noopener noreferrer">
+                  <span>03 / BUILDING ON THE GO</span>
+                  <h3>Let's pack an app.</h3>
+                  <p>A practical take on containerizing a React Native app.</p>
+                  <strong>Read on Medium ↗</strong>
+                </a>
+              </div>
+            </div>
+          </section>
           <div class="section" id="contact">
-            <div class="cc-contact-information" style="background-image: url('images/staticmap.png')">
+            <div class="cc-contact-information">
               <div class="container">
                 <div class="cc-contact">
                   <div class="row">
                     <div class="col-md-9">
                       <div class="card mb-0" data-aos="zoom-in">
-                        <div class="h4 text-center title">Contact Me</div>
+                        <div class="h4 text-center title">Let's make something happen.</div>
                         <div class="row">
                           <div class="col-md-6">
                             <div class="card-body">
-                              <form action="https://formspree.io/f/mayadqwr" method="POST">
-                                <div class="p pb-3"><strong>Feel free to contact me </strong></div>
-                                <div class="row mb-3">
-                                  <div class="col">
-                                    <div class="input-group"><span class="input-group-addon"><i
-                                          class="fa fa-user-circle"></i></span>
-                                      <input class="form-control" type="text" name="name" placeholder="Name"
-                                        required="required" />
-                                    </div>
-                                  </div>
-                                </div>
-                                <div class="row mb-3">
-                                  <div class="col">
-                                    <div class="input-group"><span class="input-group-addon"><i
-                                          class="fa fa-file-text"></i></span>
-                                      <input class="form-control" type="text" name="Subject" placeholder="Subject"
-                                        required="required" />
-                                    </div>
-                                  </div>
-                                </div>
-                                <div class="row mb-3">
-                                  <div class="col">
-                                    <div class="input-group"><span class="input-group-addon"><i
-                                          class="fa fa-envelope"></i></span>
-                                      <input class="form-control" type="email" name="_replyto" placeholder="E-mail"
-                                        required="required" />
-                                    </div>
-                                  </div>
-                                </div>
-                                <div class="row mb-3">
-                                  <div class="col mb-12">
-                                    <div class="form-group">
-                                      <textarea class="form-control" name="message" placeholder="Your Message"
-                                        required="required"></textarea>
-                                    </div>
-                                  </div>
-                                </div>
-                                <div class="row">
-                                  <div class="col">
-                                    <button class="btn btn-primary" type="submit">Send</button>
-                                  </div>
-                                </div>
-                              </form>
+                              <p>Have an idea, a question, or a recommendation for something worth reading? My inbox is open.</p>
+                              <a class="contact-link" href="mailto:aashaymotiwala29@gmail.com">Say hello ↗</a>
                             </div>
                           </div>
                           <div class="col-md-6">
                             <div class="card-body">
-                              <p class="mb-0"><strong>Address </strong></p>
-                              <p class="pb-2">Santa Clara, CA, U.S.A</p>
-                              <p class="mb-0"><strong>Phone</strong></p>
-                              <p class="pb-2">+1 669-204-8995</p>
+                              <p class="mb-0"><strong>Based in</strong></p>
+                              <p class="pb-2">Seattle, WA</p>
                               <p class="mb-0"><strong>Email</strong></p>
-                              <p>ashaymotiwala@gmail.com amotiwala@scu.edu</p>
+                              <p><a href="mailto:aashaymotiwala29@gmail.com">aashaymotiwala29@gmail.com</a></p>
                             </div>
                           </div>
                         </div>
@@ -610,14 +515,14 @@
               </div>
             </div>
           </div>
-        </div>
-      </div>
+      </main>
       <footer class="footer">
-        <div class="container text-center"><a class="cc-twitter btn btn-link "
-            href="https://twitter.com/ashaymotiwala"><i class="fa fa-twitter fa-2x " aria-hidden="true"></i></a><a
-            class="cc-instagram btn btn-link" href="https://www.instagram.com/aashay_motiwala/"><i
+        <div class="container text-center"><a class="btn btn-link" href="https://www.linkedin.com/in/aashay-motiwala-1b9123173/" aria-label="LinkedIn"><i class="fa fa-linkedin fa-2x" aria-hidden="true"></i></a><a class="btn btn-link" href="https://github.com/Aashay12" aria-label="GitHub"><i class="fa fa-github fa-2x" aria-hidden="true"></i></a><a class="btn btn-link" href="https://medium.com/@ashaymotiwala" aria-label="Medium"><i class="fa fa-medium fa-2x" aria-hidden="true"></i></a><a class="cc-twitter btn btn-link "
+            href="https://twitter.com/ashaymotiwala" aria-label="Twitter"><i class="fa fa-twitter fa-2x " aria-hidden="true"></i></a><a
+            class="cc-instagram btn btn-link" href="https://www.instagram.com/aashay_motiwala/" aria-label="Instagram"><i
               class="fa fa-instagram fa-2x " aria-hidden="true"></i></a></div>
         <div class="h4 title text-center">Aashay Motiwala</div>
+        <p class="footer-year text-center">© <span id="current-year"></span> Aashay Motiwala</p>
       </footer>
       <script src="js/core/jquery.3.2.1.min.js?ver=1.1.0"></script>
       <script src="js/core/popper.min.js?ver=1.1.0"></script>
@@ -625,6 +530,7 @@
       <script src="js/now-ui-kit.js?ver=1.1.0"></script>
       <script src="js/aos.js?ver=1.1.0"></script>
       <script src="scripts/main.js?ver=1.1.0"></script>
+      <script src="scripts/portfolio.js" defer></script>
 </body>
 
 </html>
